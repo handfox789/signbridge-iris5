@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SignBridge — factory meeting captions for Deaf workers</title>
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161c26; --panel2:#1c2432; --line:#2a3446;
+    --ink:#f2f5f9; --muted:#9fb0c3; --amber:#ffb02e; --amber2:#ff8a00;
+    --teal:#2dd4bf; --red:#ff6b6b; --radius:16px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1100px 500px at 80% -10%,#24334d 0,var(--bg) 55%);
+       color:var(--ink);font:16px/1.55 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  header{max-width:1180px;margin:0 auto;padding:34px 22px 6px}
+  .brand{display:flex;align-items:center;gap:14px}
+  .logo{width:46px;height:46px;border-radius:13px;background:linear-gradient(135deg,var(--amber),var(--amber2));
+        display:grid;place-items:center;font-size:25px;color:#1a1206;font-weight:800}
+  h1{margin:0;font-size:34px;letter-spacing:.2px}
+  h1 span{color:var(--amber)}
+  .tag{color:var(--muted);margin:8px 0 0;max-width:760px;font-size:17px}
+  .tag b{color:var(--ink)}
+  main{max-width:1180px;margin:0 auto;padding:20px 22px 40px;
+       display:grid;grid-template-columns:1.15fr .85fr;gap:20px}
+  @media(max-width:900px){main{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .card h2{margin:0 0 4px;font-size:19px}
+  .card p.sub{margin:0 0 14px;color:var(--muted);font-size:14px}
+  video{width:100%;aspect-ratio:16/9;background:#05080d;border-radius:12px;border:1px solid var(--line)}
+  .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+  button,.btn{appearance:none;border:1px solid var(--line);background:var(--panel2);color:var(--ink);
+    padding:11px 16px;border-radius:11px;font-size:15px;cursor:pointer;font-weight:600}
+  button:hover{border-color:#3d4c66}
+  button:disabled{opacity:.45;cursor:not-allowed}
+  .primary{background:linear-gradient(135deg,var(--amber),var(--amber2));color:#1a1206;border:none}
+  .primary:hover{filter:brightness(1.06)}
+  .recording{background:var(--red)!important;color:#fff!important;border:none}
+  select{background:var(--panel2);color:var(--ink);border:1px solid var(--line);
+         border-radius:11px;padding:11px;font-size:15px}
+  label.chk{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:14px;cursor:pointer}
+  #drop{border:1.5px dashed #3d4c66;border-radius:12px;padding:16px;text-align:center;color:var(--muted);
+        margin-top:14px;transition:.15s}
+  #drop.over{border-color:var(--amber);color:var(--ink);background:#1d2637}
+  #status{margin-top:14px;min-height:24px;color:var(--muted);font-size:14.5px}
+  #status.err{color:var(--red)}
+  .spin{display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--amber);
+        border-radius:50%;animation:sp .8s linear infinite;vertical-align:-2px;margin-right:8px}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  #captions{margin:6px 0 0;padding:0;list-style:none}
+  #captions li{display:flex;gap:12px;padding:11px 12px;border-radius:11px;cursor:pointer;align-items:baseline}
+  #captions li:hover{background:var(--panel2)}
+  #captions li.active{background:#26324a;outline:1px solid #3d4c66}
+  .ts{color:var(--amber);font-variant-numeric:tabular-nums;font-size:13.5px;white-space:nowrap;font-weight:700}
+  .cap-text{font-size:17px}
+  #empty{color:var(--muted);padding:18px 4px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .chip{background:var(--panel2);border:1px solid var(--line);border-radius:999px;
+        padding:4px 11px;font-size:13px;color:var(--muted)}
+  .chip b{color:var(--teal)}
+  .presets{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1180px;margin:0 auto;padding:0 22px}
+  @media(max-width:900px){.presets{grid-template-columns:1fr}}
+  .preset{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .preset .k{color:var(--amber);font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+  .preset h3{margin:6px 0 6px;font-size:18px}
+  .preset p{margin:0 0 14px;color:var(--muted);font-size:14px}
+  footer{max-width:1180px;margin:0 auto;padding:22px;color:var(--muted);font-size:13.5px}
+  footer a{color:var(--amber)}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="logo">S</div><h1>Sign<span>Bridge</span></h1></div>
+  <p class="tag"><b>Factory meeting captions for Deaf workers.</b>
+    A Deaf colleague signs to the camera; SignBridge turns it into English captions
+    on the meeting-room screen — and speaks them aloud — powered by Sign-Speak IRIS&nbsp;5.</p>
+</header>
+
+<section class="presets" aria-label="Preset samples">
+  <div class="preset">
+    <div class="k">Sample 1 · greeting</div>
+    <h3>“Hello” in ASL</h3>
+    <p>Real signing clip (CC BY-SA 3.0, Wikimedia Commons). One click loads it and translates live.</p>
+    <button data-sample="samples/hello-asl.mp4">▶ Load &amp; translate</button>
+  </div>
+  <div class="preset">
+    <div class="k">Sample 2 · sign-off</div>
+    <h3>“Bye bye” in ASL</h3>
+    <p>A second real signing clip (CC BY-SA 3.0). Watch IRIS 5 read a different signer motion.</p>
+    <button data-sample="samples/byebye-asl.mp4">▶ Load &amp; translate</button>
+  </div>
+  <div class="preset">
+    <div class="k">Sample 3 · safety phrase</div>
+    <h3>Morning safety briefing</h3>
+    <p>“Safety first: please wear your gloves and glasses before the shift starts.”
+       Hearing supervisors speak it; the caption card stays on screen.</p>
+    <button id="safetyBtn">🔊 Speak phrase</button>
+  </div>
+</section>
+
+<main>
+  <section class="card">
+    <h2>1 · Signing video</h2>
+    <p class="sub">Upload a clip, drag one in, or record from the meeting-room camera.
+       Keep the signer centred, upper body in frame, good light.</p>
+    <video id="preview" controls playsinline></video>
+    <div id="drop">Drag &amp; drop a video file here, or
+      <label class="btn" style="display:inline-block;padding:6px 12px">choose a file
+        <input id="file" type="file" accept="video/*" hidden></label>
+    </div>
+    <div class="row">
+      <button id="recordBtn">● Record from camera</button>
+      <select id="model" title="IRIS 5 model">
+        <option value="iris.5.glimpse">IRIS 5 Glimpse — fastest</option>
+        <option value="iris.5.glance" selected>IRIS 5 Glance — balanced</option>
+        <option value="iris.5.view">IRIS 5 View — more accurate</option>
+        <option value="iris.5.gaze">IRIS 5 Gaze — most accurate</option>
+      </select>
+      <button id="translateBtn" class="primary" disabled>Translate signing → captions</button>
+    </div>
+    <div id="status" role="status"></div>
+  </section>
+
+  <section class="card">
+    <h2>2 · English captions</h2>
+    <p class="sub">Click a caption to jump the video to that moment.</p>
+    <div id="empty">No captions yet — load a sample above or translate your own clip.</div>
+    <ul id="captions"></ul>
+    <div class="chips" id="chips"></div>
+    <div class="row">
+      <button id="speakBtn" disabled>🔊 Speak captions</button>
+      <button id="srtBtn" disabled>⬇ Export .srt</button>
+      <button id="copyBtn" disabled>Copy transcript</button>
+      <label class="chk"><input type="checkbox" id="autoSpeak" checked> speak automatically</label>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Built for the Sign-Speak IRIS 5 Hackathon. Recognition: Sign-Speak API
+  (<code>POST /v1/sign/translations</code>, ASL → English). Sample clips:
+  “Hello1.ogv” / “Hello2.ogv” by E5SUON, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>,
+  via Wikimedia Commons (converted to MP4, unedited signing).
+  AI captions are a draft aid — for safety-critical communication, confirm with the signer.
+</footer>
+
+<script>
+const $ = id => document.getElementById(id);
+const video = $("preview"), statusEl = $("status");
+let currentBlob = null, currentName = "", segments = [], fullText = "";
+let stream = null, recorder = null, chunks = [];
+
+function setStatus(msg, err=false, spin=false){
+  statusEl.className = err ? "err" : "";
+  statusEl.innerHTML = (spin ? '<span class="spin"></span>' : "") + msg;
+}
+function fmt(t){ const m=Math.floor(t/60), s=(t%60).toFixed(1).padStart(4,"0"); return m+":"+s; }
+function srtTime(t){
+  const h=String(Math.floor(t/3600)).padStart(2,"0"), m=String(Math.floor(t%3600/60)).padStart(2,"0"),
+        s=String(Math.floor(t%60)).padStart(2,"0"), ms=String(Math.round(t%1*1000)).padStart(3,"0");
+  return `${h}:${m}:${s},${ms}`;
+}
+function setVideo(blob, name){
+  currentBlob = blob; currentName = name;
+  video.src = URL.createObjectURL(blob);
+  $("translateBtn").disabled = false;
+  setStatus(`Loaded “${name}” (${(blob.size/1024).toFixed(0)} KB). Ready to translate.`);
+}
+$("file").addEventListener("change", e => { if(e.target.files[0]) setVideo(e.target.files[0], e.target.files[0].name); });
+const drop = $("drop");
+["dragover","dragenter"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add("over"); }));
+["dragleave","drop"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove("over"); }));
+drop.addEventListener("drop", e => { const f = e.dataTransfer.files[0]; if(f) setVideo(f, f.name); });
+
+document.querySelectorAll("[data-sample]").forEach(btn =>
+  btn.addEventListener("click", async () => {
+    setStatus("Loading sample…", false, true);
+    const r = await fetch(btn.dataset.sample);
+    setVideo(await r.blob(), btn.dataset.sample.split("/").pop());
+    translate();
+  }));
+
+$("safetyBtn").addEventListener("click", () =>
+  speak("Safety first: please wear your gloves and glasses before the shift starts."));
+
+$("recordBtn").addEventListener("click", async () => {
+  if (recorder && recorder.state === "recording"){ recorder.stop(); return; }
+  try{
+    stream = await navigator.mediaDevices.getUserMedia({video:{width:1280,height:720}, audio:false});
+  }catch(e){ setStatus("Camera unavailable: " + e.message, true); return; }
+  video.srcObject = stream; video.muted = true; video.play();
+  chunks = [];
+  recorder = new MediaRecorder(stream, {mimeType: MediaRecorder.isTypeSupported("video/webm") ? "video/webm" : ""});
+  recorder.ondataavailable = e => chunks.push(e.data);
+  recorder.onstop = () => {
+    stream.getTracks().forEach(t => t.stop()); video.srcObject = null; video.muted = false;
+    $("recordBtn").textContent = "● Record from camera";
+    $("recordBtn").classList.remove("recording");
+    setVideo(new Blob(chunks, {type: recorder.mimeType || "video/webm"}), "camera-recording.webm");
+  };
+  recorder.start();
+  $("recordBtn").textContent = "■ Stop recording";
+  $("recordBtn").classList.add("recording");
+  setStatus("Recording… sign to the camera, then press Stop.");
+});
+
+function blobToBase64(blob){
+  return new Promise((res, rej) => {
+    const r = new FileReader();
+    r.onload = () => res(r.result.split(",")[1]);
+    r.onerror = rej;
+    r.readAsDataURL(blob);
+  });
+}
+
+async function translate(){
+  if(!currentBlob) return;
+  $("translateBtn").disabled = true;
+  setStatus("Sending to Sign-Speak IRIS 5… recognising signing (usually 5–30 s).", false, true);
+  try{
+    const data = await blobToBase64(currentBlob);
+    const resp = await fetch("/api/translate", {
+      method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({data, mime_type: currentBlob.type || "video/mp4", model: $("model").value})
+    });
+    const out = await resp.json();
+    if(!resp.ok) throw new Error(out.error || ("HTTP " + resp.status));
+    renderCaptions(out);
+    setStatus(out.text ? "Done — captions ready." :
+      "Done, but no signing was recognised. Try a clearer, well-lit clip with the signer centred.");
+    if(out.text && $("autoSpeak").checked) speak(out.text);
+  }catch(e){
+    setStatus("Translation failed: " + e.message, true);
+  }finally{
+    $("translateBtn").disabled = false;
+  }
+}
+$("translateBtn").addEventListener("click", translate);
+
+function renderCaptions(out){
+  segments = out.segments || [];
+  fullText = out.text || segments.map(s => s.text).join(" ");
+  $("empty").style.display = segments.length ? "none" : "block";
+  $("empty").textContent = segments.length ? "" : "No signing recognised in this clip.";
+  const ul = $("captions"); ul.innerHTML = "";
+  segments.forEach(seg => {
+    const li = document.createElement("li");
+    li.innerHTML = `<span class="ts">${fmt(seg.start)}–${fmt(seg.end)}</span><span class="cap-text"></span>`;
+    li.querySelector(".cap-text").textContent = seg.text;
+    li.title = "Jump video to this caption";
+    li.addEventListener("click", () => { video.currentTime = seg.start; video.play(); });
+    ul.appendChild(li);
+  });
+  const chips = [];
+  if(out.model) chips.push(`model <b>${out.model}</b>`);
+  if(out.confidence != null) chips.push(`confidence <b>${(out.confidence*100).toFixed(1)}%</b>`);
+  if(out.usage?.input_seconds != null) chips.push(`video analysed <b>${out.usage.input_seconds}s</b>`);
+  $("chips").innerHTML = chips.map(c => `<span class="chip">${c}</span>`).join("");
+  const has = !!fullText;
+  $("speakBtn").disabled = !has; $("srtBtn").disabled = !segments.length; $("copyBtn").disabled = !has;
+}
+
+video.addEventListener("timeupdate", () => {
+  [...$("captions").children].forEach((li, i) => {
+    const s = segments[i];
+    li.classList.toggle("active", !!s && video.currentTime >= s.start && video.currentTime <= s.end);
+  });
+});
+
+function speak(text){
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-US"; u.rate = 0.98;
+  speechSynthesis.speak(u);
+}
+$("speakBtn").addEventListener("click", () => speak(fullText));
+$("copyBtn").addEventListener("click", async () => {
+  await navigator.clipboard.writeText(fullText);
+  setStatus("Transcript copied to clipboard.");
+});
+$("srtBtn").addEventListener("click", () => {
+  const srt = segments.map((s,i) =>
+    `${i+1}\n${srtTime(s.start)} --> ${srtTime(s.end)}\n${s.text}\n`).join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([srt], {type:"text/plain"}));
+  a.download = (currentName.replace(/\.[^.]+$/,"") || "signbridge") + ".srt";
+  a.click(); URL.revokeObjectURL(a.href);
+});
+</script>
+</body>
+</html>
